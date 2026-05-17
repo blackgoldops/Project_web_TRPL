@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angkringan Seduhan Kawan — Tempat Sederhana, Cerita Tak Sederhana</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Kursor Kustom (Animasi) -->
+    <div id="cursor"></div>
+    <div id="cursor-ring"></div>
+
+    <!-- Layar Pemuat (Loader) -->
+    <div id="loader">
+        <p class="loader-logo">Angkringan Seduhan Kawan</p>
+        <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+        <p class="loader-pct">Menyiapkan seduhan terbaik…</p>
+    </div>
+
+    <!-- Navigasi Utama -->
+    <nav id="navbar">
+        <a href="#" class="nav-logo" data-target="home">Seduhan Kawan</a>
+        <ul class="nav-links">
+            <li><a href="#" class="nav-item active" data-target="home">Beranda</a></li>
+            <li><a href="#" class="nav-item" data-target="tentang">Tentang</a></li>
+            <li><a href="#" class="nav-item" data-target="menu">Menu Malam</a></li>
+            <li><a href="#" class="nav-item" data-target="suasana">Suasana</a></li>
+            <li><a href="#" class="nav-item" data-target="kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <!-- KONTEN UTAMA (5 HALAMAN DINAMIS DENGAN ANIMASI) -->
+    <main class="page-container">
+
+        <!-- HALAMAN 1: BERANDA (HOME) -->
+        <section id="home" class="page-section active">
+            <div class="hero-bg"></div>
+            <div class="hero-content">
+                <div class="hero-eyebrow">
+                    <span>Sejak 2018 · Kota Medan</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Tempat Sederhana,</span>
+                    <span class="title-line"><em>Cerita Tak Sederhana</em></span>
+                </h1>
+                <p class="hero-sub">Di sini kopi bukan sekadar minuman — ia adalah alasan untuk duduk lebih lama, tertawa lebih keras, dan berbagi lebih banyak.</p>
+                <div class="hero-actions">
+                    <button class="btn-gold" data-target="menu"><span>Lihat Menu</span></button>
+                    <button class="btn-outline" data-target="tentang">Kenali Kami</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- HALAMAN 2: TENTANG KAMI -->
+        <section id="tentang" class="page-section">
+            <div class="container grid-2">
+                <!-- TAMPILAN CARD PREMIUM DISESUAIKAN DENGAN ASSET PICT1.JPEG -->
+                <div class="visual-frame">
+                    <div class="about-card">
+                        <img src="IMG/IMG.2.jpeg" alt="Suasana Angkringan Seduhan Kawan">
+                    </div>
+                </div>
+                <div class="text-content">
+                    <p class="eyebrow">Tentang Kami</p>
+                    <h2 class="sec-title">Warung Kecil <em>dengan Jiwa Besar</em></h2>
+                    <p class="body-text">Angkringan Seduhan Kawan lahir dari kerinduan akan tempat yang hangat — tempat di mana siapapun boleh duduk, meski hanya memesan segelas teh panas. Kami percaya bahwa kebersamaan terbaik tak memerlukan meja mewah.</p>
+                    <div class="about-stats">
+                        <div class="stat-card"><span class="stat-num" data-count="6">0</span><p>Tahun Berdiri</p></div>
+                        <div class="stat-card"><span class="stat-num" data-count="40">0</span><p>Pilihan Menu</p></div>
+                        <div class="stat-card"><span class="stat-num" data-count="500">0</span><p>Kawan Setia</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HALAMAN 3: MENU MALAM -->
+        <section id="menu" class="page-section">
+            <div class="container">
+                <div class="menu-header">
+                    <div>
+                        <p class="eyebrow">Pilihan Malam Ini</p>
+                        <h2 class="sec-title">Menu <em>Andalan</em></h2>
+                    </div>
+                    <div class="menu-filter">
+                        <button class="filter-btn active" data-filter="semua">Semua</button>
+                        <button class="filter-btn" data-filter="makan">Makanan</button>
+                        <button class="filter-btn" data-filter="gorengan">Camilan</button>
+                        <button class="filter-btn" data-filter="minum">Minuman</button>
+                    </div>
+                </div>
+
+                <div class="menu-grid">
+                    <!-- ================= KATEGORI: MAKANAN ================= -->
+                    <div class="menu-card" data-cat="makan">
+                        <img src="IMG/IMG_20260517_222830.jpg" alt="Mi Goreng Udang">
+                        <div class="menu-info">
+                            <h3>Mi Goreng Udang</h3>
+                            <p>Mi goreng bumbu spesial dengan topping telur mata sapi dan udang segar.</p>
+                            <div class="menu-footer"><span>Rp 15.000</span><button class="order-btn" data-item="Mi Goreng Udang">Pesan</button></div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-cat="makan">
+                        <img src="IMG/IMG_20260517_222817.jpg" alt="Dimsum Mentai">
+                        <div class="menu-info">
+                            <h3>Dimsum Mentai Premium</h3>
+                            <p>Dimsum lembut dibalur saus mentai gurih yang dibakar smoky.</p>
+                            <div class="menu-footer"><span>Rp 18.000</span><button class="order-btn" data-item="Dimsum Mentai Premium">Pesan</button></div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-cat="makan">
+                        <img src="IMG/IMG_20260517_222850.jpg" alt="Nasi Goreng Telur">
+                        <div class="menu-info">
+                            <h3>Nasi Goreng Kampung</h3>
+                            <p>Nasi goreng tradisional dengan rasa gurih otentik dan telur dadar.</p>
+                            <div class="menu-footer"><span>Rp 12.000</span><button class="order-btn" data-item="Nasi Goreng Kampung">Pesan</button></div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-card" data-cat="makan">
+                        <img src="IMG/IMG_20260517_222917.jpg" alt="Ayam Geprek Sambal Korek">
+                        <div class="menu-info">
+                            <h3>Ayam Geprek Spesial</h3>
+                            <p>Nasi putih panas dengan ayam krispi yang digeprek bersama sambal pedas nampol.</p>
+                            <div class="menu-footer"><span>Rp 16.000</span><button class="order-btn" data-item="Ayam Geprek Spesial">Pesan</button></div>
+                        </div>
+                    </div>
+
+                    <!-- ================= KATEGORI: GORENGAN ================= -->
+                    <div class="menu-card" data-cat="gorengan">
+                        <img src="IMG/IMG_20260517_222727.jpg" alt="Kentang Goreng">
+                        <div class="menu-info">
+                            <h3>Kentang Goreng Krispi</h3>
+                            <p>Potongan kentang bergelombang, digoreng garing dengan cocolan saus pedas.</p>
+                            <div class="menu-footer"><span>Rp 10.000</span><button class="order-btn" data-item="Kentang Goreng Krispi">Pesan</button></div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-cat="gorengan">
+                        <img src="IMG/IMG_20260517_222807.jpg" alt="Bakso Goreng">
+                        <div class="menu-info">
+                            <h3>Bakso Goreng Saus Pekat</h3>
+                            <p>Bakso goreng kopong renyah, disajikan dengan saus hitam racikan khas.</p>
+                            <div class="menu-footer"><span>Rp 8.000</span><button class="order-btn" data-item="Bakso Goreng Saus Pekat">Pesan</button></div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-card" data-cat="gorengan">
+                        <img src="IMG/IMG_20260517_222739.jpg" alt="Chicken Nugget">
+                        <div class="menu-info">
+                            <h3>Chicken Nugget Premium</h3>
+                            <p>Potongan nugget ayam tebal yang digoreng garing, disajikan hangat dengan saus tomat.</p>
+                            <div class="menu-footer"><span>Rp 12.000</span><button class="order-btn" data-item="Chicken Nugget Premium">Pesan</button></div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-cat="gorengan">
+                        <img src="IMG/IMG_20260517_222750.jpg" alt="Sosis Bakar">
+                        <div class="menu-info">
+                            <h3>Sosis Bakar Mayo</h3>
+                            <p>Sosis ukuran besar yang dikerat, dibakar dengan madu, saus, dan mayo.</p>
+                            <div class="menu-footer"><span>Rp 12.000</span><button class="order-btn" data-item="Sosis Bakar Mayo">Pesan</button></div>
+                        </div>
+                    </div>
+
+                    <!-- ================= KATEGORI: MINUMAN ================= -->
+                    <div class="menu-card" data-cat="minum">
+                        <img src="IMG/IMG_20260517_224719.jpg" alt="Es Kopi Susu">
+                        <div class="menu-info">
+                            <h3>Es Kopi Susu Kawan</h3>
+                            <p>Perpaduan espresso murni, susu segar, dan manisnya gula aren lokal yang pas.</p>
+                            <div class="menu-footer"><span>Rp 12.000</span><button class="order-btn" data-item="Es Kopi Susu Kawan">Pesan</button></div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-cat="minum">
+                        <img src="IMG/IMG_20260517_224749.jpg" alt="Jus Alpukat Cokelat">
+                        <div class="menu-info">
+                            <h3>Jus Alpukat Cokelat</h3>
+                            <p>Alpukat mentega segar diblender kental dengan siraman kental manis cokelat.</p>
+                            <div class="menu-footer"><span>Rp 15.000</span><button class="order-btn" data-item="Jus Alpukat Cokelat">Pesan</button></div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-cat="minum">
+                        <img src="IMG/IMG_20260517_224813.jpg" alt="Wedang Teh Rempah">
+                        <div class="menu-info">
+                            <h3>Wedang Teh Rempah</h3>
+                            <p>Seduhan teh hangat dengan kayu manis dan rempah apel pilihan. Menghangatkan malam.</p>
+                            <div class="menu-footer"><span>Rp 10.000</span><button class="order-btn" data-item="Wedang Teh Rempah">Pesan</button></div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-card" data-cat="minum">
+                        <img src="IMG/IMG_20260517_224741.jpg" alt="Taro Latte">
+                        <div class="menu-info">
+                            <h3>Taro Latte Hangat</h3>
+                            <p>Minuman taro yang creamy dan lembut, disajikan hangat dengan latte art cantik.</p>
+                            <div class="menu-footer"><span>Rp 14.000</span><button class="order-btn" data-item="Taro Latte Hangat">Pesan</button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HALAMAN 4: SUASANA & FILOSOFI -->
+        <section id="suasana" class="page-section">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <p class="eyebrow justify-center">Kenapa Suka Singgah?</p>
+                    <h2 class="sec-title">Suasana yang <em>Bikin Betah</em></h2>
+                </div>
+                <div class="vibe-grid">
+                    <div class="vibe-card">
+                        <div class="vibe-num">01</div>
+                        <h3>Tanpa Batas Waktu</h3>
+                        <p>Selagi bara tungku menyala, cerita dan obrolan bebas mengalir tanpa buru-buru.</p>
+                    </div>
+                    <div class="vibe-card">
+                        <div class="vibe-num">02</div>
+                        <h3>Bakar Langsung</h3>
+                        <p>Aroma panggangan arang yang khas selalu siap menemani malam panjangmu.</p>
+                    </div>
+                    <div class="vibe-card">
+                        <div class="vibe-num">03</div>
+                        <h3>Harga Ramah Kawan</h3>
+                        <p>Sebab kenyang dan bahagia di malam hari tidak harus menguras isi dompet.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HALAMAN 5: LOKASI & KONTAK -->
+        <section id="kontak" class="page-section">
+            <div class="container grid-2">
+                <div>
+                    <p class="eyebrow">Hubungi Kami</p>
+                    <h2 class="sec-title">Mari Singgah <em>Malam Ini</em></h2>
+                    <div class="contact-info">
+                        <div class="info-block">
+                            <h4>Alamat</h4>
+                            <p>Jl. Gatot Subroto No. 75</p>
+                        </div>
+                        <div class="info-block">
+                            <h4>Jam Operasional</h4>
+                            <p>Setiap Hari: 17.00 - 01.00 WIB</p>
+                        </div>
+                        <div class="info-block">
+                            <h4>WhatsApp</h4>
+                            <p>+62 812-3456-7890</p>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/6281234567890" target="_blank" class="btn-gold" style="margin-top: 2rem;">Hubungi via WhatsApp</a>
+                </div>
+                <div class="map-wrapper">
+                    <!-- Visual Pin Animasi Minimalis -->
+                    <div class="map-mock">
+                        <div class="ping"></div>
+                        <p class="map-title">Angkringan Seduhan Kawan</p>
+                        <p style="font-size: 0.8rem; color: var(--gold-light);">Jl. Gatot Subroto No. 75</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Tombol WhatsApp Melayang -->
+    <a href="https://wa.me/6281234567890" class="whatsapp-float" target="_blank">📲 Pesan Cepat</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
